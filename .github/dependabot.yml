@@ -18,11 +18,3 @@ updates:
       dependabot:
         patterns:
           - "*"
-  - package-ecosystem: "elm"
-    directory: "/"
-    schedule:
-      interval: "weekly"
-    groups:
-      dependabot:
-        patterns:
-          - "*"
